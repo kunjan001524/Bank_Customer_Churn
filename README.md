@@ -9,7 +9,7 @@ In this project, I used Python for data cleaning, exploratory data analysis (EDA
 
 The main objective is to understand customer behavior and help banks improve customer retention strategies.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Analyze customer churn rate.
 - Identify factors affecting customer attrition.
@@ -18,7 +18,7 @@ The main objective is to understand customer behavior and help banks improve cus
 - Identify high-risk customers.
 - Generate actionable business insights to improve customer retention.
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 - **Python** – Data cleaning and analysis.
 - **Pandas** – Data manipulation.
@@ -29,7 +29,7 @@ The main objective is to understand customer behavior and help banks improve cus
 - **Google Colab** – Development environment.
 - **GitHub** – Project documentation and version control.
 
-## 📂 Dataset Information
+## Dataset Information
 
 The dataset contains bank customer information, including:
 
@@ -50,7 +50,7 @@ The dataset contains bank customer information, including:
 - 0 = Customer Retained
 - 1 = Customer Churned
 
-## 🧹 Data Cleaning & Preprocessing
+##  Data Cleaning & Preprocessing
 
 - Checked missing values.
 - Checked duplicate records.
@@ -59,7 +59,7 @@ The dataset contains bank customer information, including:
 - Created additional features for analysis.
 - Prepared the cleaned dataset for SQL analysis.
 
-## 🐍 Python Analysis
+##  Python Analysis
 
 Performed Exploratory Data Analysis (EDA) using Python:
 
@@ -71,21 +71,6 @@ Performed Exploratory Data Analysis (EDA) using Python:
 - Balance and salary analysis.
 - Active vs inactive customer analysis.
 - Customer risk analysis.
-
-## 🗄️ SQL Analysis Using SQLite3
-
-Used SQL queries to answer important business questions:
-
-1. What is the total number of customers?
-2. What is the overall customer churn rate?
-3. How many customers have exited the bank?
-4. Which geographical region has the highest churn?
-5. Which age group has the highest churn rate?
-6. How does customer activity affect churn?
-7. Which customers have a high account balance?
-8. Does the number of bank products affect customer churn?
-9. What is the relationship between credit score and churn?
-10. Which customer segments have a higher churn risk?
 
 ## 💡 Business Insights
 
